@@ -60,6 +60,21 @@ A practical task management document for prioritising assignments, monitoring de
 
 [View Task Tracker](daily-task-tracker.md)
 
+
+### 7. MODEinfinity Weekly Performance & Management Reporting Dashboard
+
+An Excel-based management dashboard demonstrating weekly KPI monitoring, customer service performance, order fulfilment and administrative task completion.
+
+[View Excel Dashboard](MODEinfinity_Weekly_Performance_and_Management_Reporting_Dashboard.xlsx)
+
+### 8. MODEinfinity Business Operations & SOP Manual
+
+A practical operations manual covering customer enquiry handling, order processing, complaint management, daily administration, management reporting and document control.
+
+- [Read Markdown Version](MODEinfinity_Business_Operations_and_SOP_Manual.md)
+- [Download PDF Version](MODEinfinity_Business_Operations_and_SOP_Manual.pdf)
+- [Download Word Version](MODEinfinity_Business_Operations_and_SOP_Manual.docx)
+
 ## Tools and Platforms
 
 - Microsoft Word
