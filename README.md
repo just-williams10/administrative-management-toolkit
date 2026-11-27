@@ -26,7 +26,11 @@ This repository showcases practical administrative projects demonstrating my abi
 
 ### 1. MODEinfinity Executive Administrative Report
 
-A structured weekly executive report demonstrating administrative coordination, customer service monitoring, order follow-up and management reporting.
+
+A structured weekly executive report demonstrating executive support, customer success monitoring, order follow-up, administrative coordination and management reporting.
+
+Includes a weekly performance scorecard, administrative action tracker, operational risks, management decisions required, key achievements and priorities for the following week.
+
 
 [View Executive Administrative Report](modeinfinity-weekly-executive-report.md)
 
